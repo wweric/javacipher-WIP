@@ -149,7 +149,7 @@ public class DiffieTest{
     
     public DiffieTest(){
 		
-		int p_bits = 512; //prime
+		int p_bits = 2048; //prime
 		int g_bits = 8;	  //generator
 		int s_bits = 512; //secret
 		
